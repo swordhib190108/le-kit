@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Lily 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Music -->
+  <audio id="bg-music" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-sweet.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Scene 1: Intro -->
+  <div id="scene1">
+    <div id="game">
+      <h1>Hi Lily 🌸</h1>
+      <p>Tap the kitty to begin 🐱</p>
+      <p class="byline">by your pengAuin 🐧</p>
+
+      <div id="petals"></div>
+      <button id="kitty-btn"><span>🐱</span></button>
+    </div>
+  </div>
+
+  <!-- Scene 2: envelopes + buttons -->
+  <div id="scene2" style="display:none;">
+    <h1>Click on the envelopes 💌</h1>
+    <div id="scene2-envelopes"></div>
+    <div id="scene2-sceneB" style="display:none;"></div>
+    <div id="scene2-sceneC" style="display:none;"></div>
+  </div>
+
+  <!-- Scene 3: Jellycat heart -->
+  <div id="scene3" style="display:none;">
+    <div id="scene3-ui">
+      <button id="back-to-scene2">← Back</button>
+      <h1 id="scene3-title">Little Things I Love About You 💗</h1>
+      <div id="scene3-sub">Tap the jellycats 🤍</div>
+      <div id="scene3-counter">0</div>
+    </div>
+    <div id="scene3-cards"></div>
+  </div>
+
+  <!-- Scene 4: Warmth builder -->
+  <div id="scene4" style="display:none;">
+    <div id="scene4-ui">
+      <button id="back-to-scene2-from4">← Back</button>
+      <div id="scene4-counter">Warmth: 0%</div>
+    </div>
+
+    <!-- Two-layer background for portrait photos -->
+    <div id="scene4-bg-cover"></div>
+    <div id="scene4-bg-contain"></div>
+
+    <div id="warmth-wrap">
+      <div id="warmth-title">Even with distance… we still build warmth.</div>
+      <div id="warmth-sub"></div>
+
+      <div id="warmth-ring">
+        <div id="warmth-ring-inner">
+          <img id="warmth-jelly" src="jellycat.png" alt="jellycat" draggable="false" />
+        </div>
+      </div>
+
+      <div id="warmth-hint">
+        Tap = hug 🤍 · Hold = stay 🫶 · Drag lilies into the jellycat 🌸
+      </div>
+    </div>
+
+    <div id="scene4-petals"></div>
+    <div id="scene4-final"></div>
+    <div id="scene4-whisper"></div>
+  </div>
+
+  <!-- Scene 5: Clouds → Stars -->
+  <div id="scene5" style="display:none;">
+    <div id="scene5-ui">
+      <button id="back-to-scene2-from5">← Back</button>
+      <div id="scene5-counter">0/0 cleared ✨</div>
+    </div>
+
+    <div id="scene5-sky"></div>
+    <div id="scene5-stars"></div>
+    <div id="scene5-clouds"></div>
+
+    <div id="scene5-final"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
